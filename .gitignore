@@ -1,0 +1,4 @@
+*.o
+.vscode/
+makefile_o/
+.DS_Store
